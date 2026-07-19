@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Jacky Feng
 
-<!--
-**MournfulOx/MournfulOx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software and gameplay programmer studying Computer Science at
+Taylor's University in Malaysia.
 
-Here are some ideas to get you started:
+I build gameplay systems, narrative games, and practical software
+using C++, Unreal Engine 5, Godot, Python, and Flutter.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Working On
+
+- A C++ action roguelike project in Unreal Engine 5
+- YAKO / 夜行, a PSX-style narrative game built with Godot
+- Modular gameplay systems, enemy AI, shaders, and tools
+
+## Tech
+
+C++ · Unreal Engine 5 · Godot · GDScript · Python · Flutter · Git
+
+## Links
+
+- Portfolio: https://www.jackydevbit.top
+- LinkedIn: https://www.linkedin.com/in/jiaqi-jacky-feng
