@@ -35,17 +35,6 @@ midnight Japanese city street.
 
 ---
 
-### [The Last Samurai](https://github.com/MournfulOx/THE_LAST_SAMURAI)
-
-A side-scrolling action game built from scratch with LÖVE2D.
-
-- Custom combat, animation, and energy systems
-- Multiple enemy types and boss mechanics
-- Area-based progression and dynamic spawning
-- Modular Lua project structure
-
-**Tech:** Lua · LÖVE2D · Game Development
-
 ## Currently Exploring
 
 - Modular gameplay architecture in Unreal Engine 5
